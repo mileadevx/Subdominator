@@ -12,7 +12,7 @@ jobs:
         kind: ['linux', 'windows']
         include:
           - kind: linux
-            os: ubuntu-20.04
+            os: self-hosted
             target: linux-x64
             ext: ''
           - kind: windows
